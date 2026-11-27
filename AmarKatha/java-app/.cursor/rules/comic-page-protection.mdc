@@ -1,0 +1,16 @@
+---
+description: Remind that comic page protection is still undone
+alwaysApply: true
+---
+
+# Comic page protection is not done
+
+Comic pages can still be downloaded from public `/media/` URLs. This work is open on purpose.
+
+When a session starts work on this product, remind the user once, in the first reply, that comic page protection is still undone. Point them at `docs/planning/comic-page-protection.md`. Do not implement that plan unless they ask.
+
+The plan decides three things:
+
+- Serve display images without a permanent public URL. Originals stay off the reader. A watermark is for tracing leaks, not for blocking screenshots.
+- Copyright is one creator agreement at signup, plus the existing publish checkbox and a hash of each uploaded file. Not a new signed notice per comic or per page.
+- Each page gets a detached signature made in the creator's browser over the original bytes. Do not embed the signature in the image. WebP conversion would destroy it. The signature proves the stored original was not swapped. It does not prove the creator owns the copyright.

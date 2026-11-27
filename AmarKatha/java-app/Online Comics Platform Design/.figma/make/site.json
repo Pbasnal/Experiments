@@ -1,0 +1,10 @@
+{
+  "description": "A platform for artists to publish and discover quality Indian and regional comics, emphasizing compelling stories over artwork quality.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
