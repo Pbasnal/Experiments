@@ -278,7 +278,7 @@ Elena had taken the washstand without claiming it. She ran a finger along the ba
 "I would still prefer not to cast them before we get to the witch. It would be great if we can avoid any serious conflict till midnight"
 
 
-"Then we work the slope smart," Lyra said. "Raven ahead. Cassius, Elena—eyes on the flanks with whatever you've packed that can smell a thing before it smells us. If something moves, we bend the path before we bend steel. I'd rather lose twenty yards than pick a fight on the hill."
+"Long-range scout formation, then," Lyra said. "Raven on the treetops. Cassius, Elena—scrying eyes on the flanks. If something moves, we bend the path before we bend steel. I'd rather lose twenty yards than pick a fight on the slope."
 
 Elena turned from the basin. "If we meet her at the top and we still can't tell Wraith from Umbra—"
 
