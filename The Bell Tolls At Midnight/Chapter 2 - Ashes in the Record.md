@@ -278,7 +278,7 @@ Elena had taken the washstand without claiming it. She ran a finger along the ba
 "I would still prefer not to cast them before we get to the witch. It would be great if we can avoid any serious conflict till midnight"
 
 
-"Long-range scout formation, then," Lyra said. "Raven on the treetops. Cassius, Elena—scrying eyes on the flanks. If something moves, we bend the path before we bend steel. I'd rather lose twenty yards than pick a fight on the slope."
+"Then we work the slope smart," Lyra said. "Raven ahead. Cassius, Elena—eyes on the flanks with whatever you've packed that can smell a thing before it smells us. If something moves, we bend the path before we bend steel. I'd rather lose twenty yards than pick a fight on the hill."
 
 Elena turned from the basin. "If we meet her at the top and we still can't tell Wraith from Umbra—"
 
@@ -600,4 +600,234 @@ His fingers trembled after he let go.
 Outside, fog pressed against the vestry window. Somewhere down the lane, in the inn, the adventurers were still awake.
 
 Brenn lifted the case and went to meet the morning.
+
+## Scene 4
+
+The sun had climbed high enough to bleach the harbor roofs by the time they left Gravedawn. It gave no warmth. Their shadows kept close beneath them, short as leashes.
+
+The east path began behind the cooper sheds, where cart ruts narrowed between gorse and stone. By the second bend, the town had vanished. The sea wind followed, salt on the tongue, and the hill took the sound of the harbor away one piece at a time.
+
+Raven walked ahead, near enough to signal and far enough to disappear. Lyra kept the middle. Cassius held the right flank with his detection scroll rolled loose in one hand. Elena watched the left, fingers resting on the little charm at her throat. Brenn carried his case. Theron took the rear and watched the people who thought they were watching the path.
+
+No one spoke until the first empty house.
+
+A boot-last stood behind its cracked window. On the narrow field beside it, beans had climbed their stakes and begun to sag. A hoe leaned against the fence. The front door was barred from the outside.
+
+Brenn stopped. He knew the house.
+
+“Ferrit’s,” he said. “He mended boots for half the harbor.”
+
+“Where is he now?” Lyra asked.
+
+“Church quarters. His wife, the boys, and his mother. I found them room.” Brenn’s hand tightened on the case strap. “The hoe was standing when I left.”
+
+Raven had gone to the door. She touched the bar, then the dust beneath it. “They left on their feet.”
+
+Cassius’s crystal warmed. He turned toward the gorse.
+
+“Something’s feeding in there. Heavy. Four-legged.”
+
+Elena’s charm drew against her fingers. “Not a spirit. Same direction.”
+
+Lyra glanced from the field to the brush. “Can we go around?”
+
+Raven pointed downslope. “There’s a sheep track above the fence. We’ll cross the edge of the beans.”
+
+“Then we cross it.”
+
+They stepped over the low rows. The soil gave under their boots. A tendril caught Lyra’s greave and snapped; she pulled it free without looking back. In the gorse, something worried bone against stone. No one drew steel. They were past the field before the sound stopped.
+
+Brenn looked once toward the house. “I’ll tell Ferrit the fence held.”
+
+“Tell him the beans didn’t,” Raven said. “He’ll know what that means.”
+
+The track climbed among field walls, their stones slumped into the grass. Farther on, a cluster of houses stood with their windows open to the weather. There were four, perhaps five. The roofs had caved in at different times. No two had fallen the same way.
+
+Elena stopped at the nearest threshold. A salt circle remained there, broken where rain had run from the lintel.
+
+“Not recent,” she said.
+
+“Some families went years ago,” Brenn replied. “Others stayed until the harbor road was all they had left.”
+
+He started on. No one asked how many had stayed too long.
+
+A hollow oak leaned over the path. Raven raised her fist. The party halted.
+
+She reached into a split in the trunk and drew out a scrap of cloth, folded small and still dry. Inside lay an iron sun worn smooth at its edges and a wooden bead carved with a star. The star’s fine cuts held dark soil.
+
+Cassius leaned close without touching either piece. “That sun’s older than the chapel tokens.”
+
+“And the star?” Elena asked.
+
+“An observatory mark. I’ve seen the same cut in the travel account.” He turned the bead in the light. “Not on a pendant. In the margin of a prayer.”
+
+Lyra looked at Brenn. He was studying the sun.
+
+“Someone tied them together,” she said.
+
+“Yes.”
+
+“Who?”
+
+Brenn put his hand back on the case strap. “Someone who thought both mattered.”
+
+Raven wrapped the pieces again and tucked them away. “Then we keep them dry.”
+
+The oak’s roots had grown around a flat stone, splitting it without lifting it. They passed under the branches, and the path narrowed.
+
+“Cassius,” Lyra said. “What did the records say about the academy leaving?”
+
+He shifted his satchel. “That it did. They studied the stars, then the academy was gone. No evacuation order. No cause. Just a last entry and a gap.”
+
+“An academy doesn’t disappear,” Elena said.
+
+“Buildings do. People leave them.”
+
+“Not without taking their records.”
+
+Cassius glanced at the hollow oak behind them. “That’s the part I don’t like.”
+
+Brenn kept his gaze on the path. “The Flame has kept rooms whose purpose the harbor sermons never mention.”
+
+“Is that a warning?” Lyra asked.
+
+“It’s what I know.”
+
+“Do you know why they left?”
+
+“No.” Brenn stepped over a root. “And I won’t turn suspicion into fact to make the climb easier.”
+
+Cassius unrolled his notes as he walked, shielding the page from the wind. “The account that links the academy to the Church is a traveler’s journal. One source. No seal, no copy in the archive. It could be wrong.”
+
+“Or the archive could be tidy,” Raven called from ahead.
+
+“Both are possible,” Cassius said.
+
+Elena’s charm went cold. She stopped so suddenly that Lyra nearly walked into her.
+
+“Left.” Elena held the charm away from her body. Its little iron disc had gone white with frost. “No weight. No pulse.”
+
+Cassius’s scroll darkened along its inked edge, the line bending toward the gorse.
+
+“Slow drift,” he said. “It hasn’t fixed on us.”
+
+Raven crouched and pointed to a break in the wall. Beyond it, an old hut had lost half its roof. “We go behind that. Keep the wall between us and the cold.”
+
+Lyra looked at the track ahead. “How much time?”
+
+“Less than a fight. More than a detour.”
+
+“Take it.”
+
+They moved without speaking. The hut’s doorway had been salted once. The pale ring had washed down the slope, leaving a white line in the mud. As they passed, Elena’s charm warmed a fraction. Cassius’s scroll cleared.
+
+No one looked into the hut.
+
+“Jamis said it used to be thinner,” Elena said after they had walked on. “The hill.”
+
+Brenn nodded. “When I first came here, people still gathered mushrooms on the lower slopes.”
+
+“Jamis went up as a boy,” Lyra said. “With friends.”
+
+“Before anyone had to be dared.” Elena’s eyes stayed on the trail. “He said the black core was intact. The outer buildings were already broken. He saw a knight walking the halls.”
+
+“Did it attack them?”
+
+“No. They watched it. Then they went home.”
+
+Cassius rubbed the edge of his glasses. “That was seventy years ago?”
+
+“Near enough.”
+
+“And now the dead reach the road.” He looked toward the tower, still hidden beyond the trees. “Something changed.”
+
+“Or something that was there stopped keeping to the halls,” Raven said.
+
+Lyra glanced at her. “You think the knight is the thing taking people?”
+
+“I think we haven’t seen the knight.” Raven kept moving. “And I don’t know what took them.”
+
+Elena’s hand closed over the charm. “The old woman’s family called him a suitor. The Church called him one of the three acolytes who killed the witch. Harbin’s rolls call him a Stoneclaw adventurer, missing around the time the academy burned.”
+
+“Three stories,” Lyra said. “One dead man.”
+
+“Maybe,” Cassius replied. “The dates overlap, but they don’t fit cleanly. If the Stoneclaw was the knight Jamis saw, he could have been caught in the fire. Or the curse. Or neither.”
+
+Brenn’s boot struck a stone harder than the ground required. “Be careful where you lay blame.”
+
+Cassius met his eyes. “I’m being careful. That’s why I haven’t named it.”
+
+The path bent around a farmhouse on a rise. Its garden wall still stood, though roses had forced their way through the mortar. A porch sagged over the front door. The upper windows were dark, their glass filmed with salt.
+
+Raven signaled them to stop before the wall.
+
+“Something’s under the garden,” Cassius whispered. His crystal gave one brief pulse of light. “Beast. Close.”
+
+Raven studied the earth beyond the wall. A narrow track entered the nettles and came back out. The prints were too deep for a dog.
+
+“Den,” she said. “We pass above it.”
+
+“Could be a clear route through the house,” Theron said from behind them.
+
+“Could be a dead end with a hungry thing in it.” Raven pointed to the slope above the porch. “There. Single file.”
+
+Lyra looked at the wall, then at the narrow ledge. “Raven first. I’ll take the rear.”
+
+The house’s windows followed them as they went by. At the far end of the wall, something scraped beneath the rose roots. Elena’s charm stayed warm. Cassius’s crystal dimmed. They kept climbing.
+
+The trees thinned. Through them, the tower appeared in pieces: black stone without a seam, then a broken roof, then a timber gallery leaning against the core as if it had tried to hold it upright. The dark stone caught no sunlight. A faint line along one carved edge showed where the academy had once built over it.
+
+Cassius slowed. “The observatory.”
+
+“Keep your eyes on the path,” Lyra said.
+
+He did. After three steps, he looked again.
+
+Raven returned from the next rise and gave the all-clear signal, then pointed to the gorse ahead. “Two bends. After that, we lose the trees.”
+
+“How much can you see?” Theron asked.
+
+“Enough to know the open ground has no cover. Not enough to know what’s using it.”
+
+Lyra checked the straps on her sword harness. “Then we cross together. Brenn, keep your light boxed until I call it.”
+
+He touched the case. “I can manage without being a beacon.”
+
+“Cassius, tell me before you’re empty.”
+
+“I will.”
+
+“Elena, if someone goes down—”
+
+“I know. We don’t chase a spirit into the brush, and we don’t leave our own there.”
+
+Lyra nodded. “Raven, point.”
+
+A pale shape crossed the gap between two trees above them. It was gone before Cassius could turn his head.
+
+He swallowed. “Was that—”
+
+“Don’t name it,” Raven said. “Not until we have more than a glimpse.”
+
+Theron drew even with Lyra. “Spacing held. They took the long routes when you called them. No one broke line.”
+
+“Are you writing a report already?”
+
+“I’m always writing it.”
+
+“Then leave out the parts where we were frightened.”
+
+“I don’t write pretty.”
+
+Raven lifted her fist. The party stopped at the last screen of gorse. Beyond it, the ground opened toward the hill’s shoulder. The tower stood over the broken academy, its old stone higher than the roofs that clung to it.
+
+Raven pointed through the gap. “That’s where the path becomes visible from the tower.”
+
+Lyra set her feet. “Then we stop talking and cross when she says.”
+
+Below them, Gravedawn lay hidden by the slope. Behind them, the empty houses kept their doors open to the weather. Ahead, the black stone waited without a window lit.
+
+Raven lowered her hand.
+
+“Move.”
 
